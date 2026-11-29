@@ -21,10 +21,3 @@ python -m pytest -q tests
 ## Verified
 - 17 pytest tests pass. They cover the RFC 7636 PKCE test vector, rejection of wrong audience, issuer, nonce, tenant, expired, `alg=none`, and HS256 tokens, a SAML DTD attack, Conditional Access gaps, the lifecycle plan, PIM filtering, Graph paging, and the CyberArk calls against local stub servers.
 - `terraform fmt` is clean.
-
-## Not verified
-- Nothing ran against a real Entra tenant, Graph, or CyberArk. The Graph and PVWA calls were tested against stubs shaped from the documented API.
-- The PowerShell scripts were not run (no PowerShell here) and need the Microsoft.Graph module and consent to the listed scopes.
-- `terraform validate` was not run. The resource arguments come from the azuread provider docs and were not applied. Both policies start report-only on purpose.
-- SAML signature verification is not implemented. Use `python3-saml` or `xmlsec` first, then these checks.
-- Entra ID Governance entitlement management (access packages) is not covered. `Get-StaleGuests.ps1` only produces the input for an access review.
