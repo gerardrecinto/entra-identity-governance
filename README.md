@@ -1,5 +1,7 @@
 # entra-identity-governance
 
+**Live site:** [https://gerardrecinto.github.io/entra-identity-governance/](https://gerardrecinto.github.io/entra-identity-governance/)
+
 Identity checks and automation for Microsoft Entra ID: validate OIDC tokens correctly, lint Conditional Access, find standing admin roles that should be PIM-eligible, plan joiner/mover/leaver changes, and onboard privileged accounts to CyberArk.
 
 | Area | Files |
