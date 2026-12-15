@@ -15,8 +15,14 @@ Identity checks and automation for Microsoft Entra ID: validate OIDC tokens corr
 | PowerShell and Microsoft Graph | `powershell/`: standing admins, a report-only MFA policy, stale guests for access reviews |
 | Terraform | `terraform/main.tf`: two Conditional Access policies (report-only), a group, and an Azure RBAC role assignment |
 
+Run the tests locally with Git and Python 3.12. No tenant or credentials needed.
+
 ```bash
-pip install -r requirements.txt
+git clone https://github.com/gerardrecinto/entra-identity-governance
+cd entra-identity-governance
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
 python -m pytest -q tests
 ```
 
